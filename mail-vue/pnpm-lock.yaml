@@ -19,7 +19,7 @@ importers:
         version: 12.8.2
       axios:
         specifier: ^1.7.8
-        version: 1.11.0
+        version: 1.11.0(debug@4.4.1)
       compressorjs:
         specifier: ^1.2.1
         version: 1.2.1
@@ -65,7 +65,7 @@ importers:
     devDependencies:
       '@vitejs/plugin-vue':
         specifier: ^5.2.1
-        version: 5.2.4(vite@7.1.5(less@4.4.1)(sass@1.91.0)(terser@5.43.1))(vue@3.5.20)
+        version: 5.2.4(vite@7.1.5(less@4.4.1)(sass@1.91.0)(terser@5.51.3))(vue@3.5.20)
       less:
         specifier: ^4.2.2
         version: 4.4.1
@@ -73,8 +73,8 @@ importers:
         specifier: ^1.82.0
         version: 1.91.0
       terser:
-        specifier: ^5.39.0
-        version: 5.43.1
+        specifier: ^5.51.3
+        version: 5.51.3
       unplugin-auto-import:
         specifier: ^19.3.0
         version: 19.3.0(@vueuse/core@12.8.2)
@@ -83,10 +83,10 @@ importers:
         version: 28.8.0(@babel/parser@7.28.3)(vue@3.5.20)
       vite:
         specifier: 7.1.5
-        version: 7.1.5(less@4.4.1)(sass@1.91.0)(terser@5.43.1)
+        version: 7.1.5(less@4.4.1)(sass@1.91.0)(terser@5.51.3)
       vite-plugin-pwa:
         specifier: ^1.0.3
-        version: 1.0.3(vite@7.1.5(less@4.4.1)(sass@1.91.0)(terser@5.43.1))(workbox-build@7.3.0)(workbox-window@7.3.0)
+        version: 1.0.3(vite@7.1.5(less@4.4.1)(sass@1.91.0)(terser@5.51.3))(workbox-build@7.3.0)(workbox-window@7.3.0)
 
 packages:
 
@@ -2229,8 +2229,8 @@ packages:
     resolution: {integrity: sha512-G13vtMYPT/J8A4X2SjdtBTphZlrp1gKv6hZiOjw14RCWg6GbHuQBGtjlx75xLbYV/wEc0D7G5K4rxKP/cXk8Bw==}
     engines: {node: '>=10'}
 
-  terser@5.43.1:
-    resolution: {integrity: sha512-+6erLbBm0+LROX2sPXlUYx/ux5PyE9K/a92Wrt6oA+WDAoFTdpHE5tCYCI5PNzq2y8df4rA+QgHLJuR4jNymsg==}
+  terser@5.51.3:
+    resolution: {integrity: sha512-j5jPZZ6Sz0Eg2unusKhdRzUhUlHXJ3Bw2AkIXyJ6AqajWwihUlZOdJS+KSnZzmtVk6mFGdm3hHg0+M2sgyEz5Q==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -2422,6 +2422,7 @@ packages:
   vue-i18n@11.1.11:
     resolution: {integrity: sha512-LvyteQoXeQiuILbzqv13LbyBna/TEv2Ha+4ZWK2AwGHUzZ8+IBaZS0TJkCgn5izSPLcgZwXy9yyTrewCb2u/MA==}
     engines: {node: '>= 16'}
+    deprecated: This version is NOT deprecated. Previous deprecation was a mistake.
     peerDependencies:
       vue: ^3.0.0
 
@@ -3417,7 +3418,7 @@ snapshots:
     dependencies:
       serialize-javascript: 6.0.2
       smob: 1.5.0
-      terser: 5.43.1
+      terser: 5.51.3
     optionalDependencies:
       rollup: 2.79.2
 
@@ -3526,9 +3527,9 @@ snapshots:
 
   '@types/web-bluetooth@0.0.21': {}
 
-  '@vitejs/plugin-vue@5.2.4(vite@7.1.5(less@4.4.1)(sass@1.91.0)(terser@5.43.1))(vue@3.5.20)':
+  '@vitejs/plugin-vue@5.2.4(vite@7.1.5(less@4.4.1)(sass@1.91.0)(terser@5.51.3))(vue@3.5.20)':
     dependencies:
-      vite: 7.1.5(less@4.4.1)(sass@1.91.0)(terser@5.43.1)
+      vite: 7.1.5(less@4.4.1)(sass@1.91.0)(terser@5.51.3)
       vue: 3.5.20
 
   '@vue/compiler-core@3.5.20':
@@ -3703,9 +3704,9 @@ snapshots:
     dependencies:
       possible-typed-array-names: 1.1.0
 
-  axios@1.11.0:
+  axios@1.11.0(debug@4.4.1):
     dependencies:
-      follow-redirects: 1.15.11
+      follow-redirects: 1.15.11(debug@4.4.1)
       form-data: 4.0.4
       proxy-from-env: 1.1.0
     transitivePeerDependencies:
@@ -4077,7 +4078,9 @@ snapshots:
     dependencies:
       to-regex-range: 5.0.1
 
-  follow-redirects@1.15.11: {}
+  follow-redirects@1.15.11(debug@4.4.1):
+    optionalDependencies:
+      debug: 4.4.1
 
   for-each@0.3.5:
     dependencies:
@@ -4852,7 +4855,7 @@ snapshots:
       type-fest: 0.16.0
       unique-string: 2.0.0
 
-  terser@5.43.1:
+  terser@5.51.3:
     dependencies:
       '@jridgewell/source-map': 0.3.11
       acorn: 8.15.0
@@ -5010,18 +5013,18 @@ snapshots:
     dependencies:
       inherits: 2.0.3
 
-  vite-plugin-pwa@1.0.3(vite@7.1.5(less@4.4.1)(sass@1.91.0)(terser@5.43.1))(workbox-build@7.3.0)(workbox-window@7.3.0):
+  vite-plugin-pwa@1.0.3(vite@7.1.5(less@4.4.1)(sass@1.91.0)(terser@5.51.3))(workbox-build@7.3.0)(workbox-window@7.3.0):
     dependencies:
       debug: 4.4.1
       pretty-bytes: 6.1.1
       tinyglobby: 0.2.14
-      vite: 7.1.5(less@4.4.1)(sass@1.91.0)(terser@5.43.1)
+      vite: 7.1.5(less@4.4.1)(sass@1.91.0)(terser@5.51.3)
       workbox-build: 7.3.0
       workbox-window: 7.3.0
     transitivePeerDependencies:
       - supports-color
 
-  vite@7.1.5(less@4.4.1)(sass@1.91.0)(terser@5.43.1):
+  vite@7.1.5(less@4.4.1)(sass@1.91.0)(terser@5.51.3):
     dependencies:
       esbuild: 0.25.9
       fdir: 6.5.0(picomatch@4.0.3)
@@ -5033,7 +5036,7 @@ snapshots:
       fsevents: 2.3.3
       less: 4.4.1
       sass: 1.91.0
-      terser: 5.43.1
+      terser: 5.51.3
 
   vue-demi@0.14.10(vue@3.5.20):
     dependencies:
